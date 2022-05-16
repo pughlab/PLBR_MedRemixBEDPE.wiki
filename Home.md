@@ -5,10 +5,10 @@
 Clone this github repo to local:
 ```{bash}
 cd /path/to/some/directory
-git clone git@github.com:pughlab/PLBR_MedRemixBEDPE.git
+git clone https://github.com/pughlab/PLBR_MedRemixBEDPE/
 ```
 
-Table of contents
+### Table of contents
 
 1. Setup environment and dependencies
 2. Download reference files
